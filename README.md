@@ -1,16 +1,15 @@
+# jellegroen
+<img src="https://komarev.com/ghpvc/?username=jellegroen&color=ff5100"> <img src="https://img.shields.io/github/last-commit/jellegroen/jellegroen.svg"> 
+<img src="https://img.shields.io/badge/projects-0-orange"> <img alt="GitHub followers" src="https://img.shields.io/github/followers/jellegroen?label=Follow&style=social">
+
 Omor
 
-<!--
-**jellegroen/jellegroen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Stats
+![jellegroen's GitHub stats](https://github-readme-stats.vercel.app/api?username=jellegroen&show_icons=true&theme=vision-friendly-dark&count_private=true&hide_border=true)
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick links
+
+* https://shields.io/
+* https://genshin.hoyoverse.com/en/home
+* https://store.steampowered.com/app/1150690/OMORI/

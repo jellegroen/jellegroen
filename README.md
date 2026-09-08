@@ -4,12 +4,4 @@
 
 Omor
 
-### Stats
-![jellegroen's GitHub stats](https://github-readme-stats.vercel.app/api?username=jellegroen&show_icons=true&theme=vision-friendly-dark&count_private=true&hide_border=true)
 
-
-### Quick links
-
-* https://shields.io/
-* https://genshin.hoyoverse.com/en/home
-* https://store.steampowered.com/app/1150690/OMORI/
